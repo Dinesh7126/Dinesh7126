@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Electronics and Telecommunication Engineering student at **Sambalpur University Institute of Information Technology (SUIIT), Burla**, with a Diploma background from **SK DAV Government Polytechnic, Rourkela**.
+I'm an Electronics and Communication Engineering student at **Sambalpur University Institute of Information Technology (SUIIT), Burla**, with a Diploma background from **SK DAV Government Polytechnic, Rourkela**.
 
 I'm passionate about combining electronics, programming and technology to develop practical solutions.
 
